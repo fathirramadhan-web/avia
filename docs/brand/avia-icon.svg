@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="aviaBg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151D2F"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+    <linearGradient id="aviaPrism" x1="16" y1="14" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="52%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="aviaStroke" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="url(#aviaBg)" stroke="url(#aviaStroke)" stroke-width="2"/>
+  <path d="M32 10L47 18.5V22.5L32 14L17 22.5V41.5L13 44V18.5L32 10Z" fill="url(#aviaPrism)" opacity="0.88"/>
+  <path d="M47 26.5L51 24V45.5L32 54L16 45L20 42.5L32 49.5L47 41V26.5Z" fill="url(#aviaPrism)" opacity="0.88"/>
+  <path d="M32 19L43.5 43H37.8L35.4 37.5H28.6L26.2 43H20.5L32 19ZM30.3 33.2H33.7L32 28.4L30.3 33.2Z" fill="url(#aviaPrism)"/>
+  <path d="M46.5 16L48 19.5L51.5 21L48 22.5L46.5 26L45 22.5L41.5 21L45 19.5L46.5 16Z" fill="#22D3EE"/>
+</svg>
